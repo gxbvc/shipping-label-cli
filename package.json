@@ -1,0 +1,23 @@
+{
+  "name": "shipping-label-cli",
+  "version": "1.0.0",
+  "description": "Generate shipping labels via EasyPost API",
+  "type": "module",
+  "bin": {
+    "shipping-label-cli": "./bin/shipping-label-cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@easypost/api": "^7.0.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  }
+}
